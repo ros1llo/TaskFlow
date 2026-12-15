@@ -1,0 +1,194 @@
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  align-items: stretch;
+}
+
+.column {
+  min-height: 420px;
+  padding-bottom: 16px;
+  border-radius: var(--radio);
+  background: rgba(255, 255, 255, 0.55);
+}
+.done { background: rgba(230, 246, 232, 0.65); }
+
+.column-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 16px;
+  margin-bottom: 12px;
+  border-radius: var(--radio) var(--radio) 0 0;
+  font-size: 17px;
+  font-weight: 800;
+}
+.todo .column-header  { background: #dbe4fb; }
+.doing .column-header { background: #d6efe3; }
+.done .column-header  { background: #dcf2d8; }
+.done .column-header i { color: var(--docs); }
+
+.dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+}
+.todo .dot  { background: var(--primario); }
+.doing .dot { background: var(--docs); }
+
+.count {
+  margin-left: auto;
+  width: 28px;
+  height: 28px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--blanco);
+  font-size: 14px;
+}
+
+.task {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin: 0 10px 12px;
+  padding: 14px;
+  border-radius: 12px;
+  background: var(--blanco);
+  box-shadow: var(--sombra);
+  transition: transform 0.2s;
+}
+.task:hover { transform: translateY(-2px); }
+
+.check {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+  margin-top: 2px;
+  display: grid;
+  place-items: center;
+  border: 2px solid #b9bccf;
+  border-radius: 50%;
+}
+.task-info { flex: 1; }
+.task h4 {
+  margin-bottom: 8px;
+  font-size: 15px;
+  font-weight: 700;
+}
+.task-meta {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+  color: var(--texto-suave);
+}
+.more { color: #9a9db3; cursor: pointer; }
+
+.tag {
+  padding: 3px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+}
+.tag-diseno   { background: #dce6ff; color: var(--diseno); }
+.tag-frontend { background: #e5e1ff; color: #5b3fd9; }
+.tag-docs     { background: #d6f3e5; color: var(--docs); }
+.tag-backend  { background: #fbe9c8; color: #b5761a; }
+.tag-bug      { background: #fbd3d6; color: var(--bug); }
+
+/* Tarea completada */
+.task.completed h4 {
+  text-decoration: line-through;
+  color: var(--texto-suave);
+}
+.task.completed .check {
+  border-color: var(--docs);
+  background: var(--docs);
+  color: var(--blanco);
+  font-size: 10px;
+}
+.fiesta { font-size: 20px; }
+
+/* ===== 6. PANEL DERECHO ===== */
+.progress { padding: 20px; }
+.progress h3,
+.categories h3 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 17px;
+  font-weight: 800;
+}
+.progress h3 i { color: var(--primario); }
+
+/* Círculo de progreso hecho solo con CSS */
+.ring {
+  width: 130px;
+  height: 130px;
+  margin: 18px auto 12px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: conic-gradient(var(--docs) 0 33%, #e3e5ee 33% 100%);
+}
+.ring span {
+  width: 106px;
+  height: 106px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--blanco);
+  font-size: 32px;
+  font-weight: 800;
+}
+.progress p {
+  text-align: center;
+  font-weight: 600;
+  color: var(--texto-suave);
+}
+
+.categories {
+  margin-top: 18px;
+  padding-top: 16px;
+  border-top: 1px solid var(--borde);
+}
+.categories ul { margin-top: 10px; }
+.categories li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 5px 0;
+  font-weight: 600;
+}
+.categories li span:last-child { margin-left: auto; }
+
+.cat {
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+}
+.cat-diseno   { background: var(--diseno); }
+.cat-backend  { background: var(--backend); }
+.cat-frontend { background: var(--frontend); }
+.cat-docs     { background: var(--docs); }
+.cat-bug      { background: var(--bug); }
+
+.motivation {
+  padding: 24px 18px;
+  text-align: center;
+  border-radius: var(--radio);
+  background: linear-gradient(160deg, #e5e0fd, #d3cbfb);
+}
+.trofeo { font-size: 42px; }
+.motivation h3 {
+  margin: 6px 0;
+  font-size: 22px;
+  font-weight: 800;
+}
+.motivation p { color: #3a3e5c; }
+
+/* Responsive de esta parte */
+@media (max-width: 800px) {
+  .board { grid-template-columns: 1fr; }
+}
