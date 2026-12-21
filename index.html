@@ -5,12 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>TaskFlow - Organiza y avanza</title>
 
-  <!-- Fuente e iconos -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 
-  <!-- Nuestros estilos -->
   <link rel="stylesheet" href="css/base.css">
   <link rel="stylesheet" href="css/cabecera.css">
   <link rel="stylesheet" href="css/tablero.css">
@@ -18,21 +16,71 @@
 <body>
   <div class="app">
 
-    
+    <aside class="sidebar">
+<div class="logo">
+<i class="fa-solid fa-square-check"></i>
+<span>Task<b>Flow</b></span>
+</div>
+ 
+      <nav class="menu">
+<a href="#" class="menu-item active"><i class="fa-solid fa-house"></i> Inicio</a>
+<a href="#" class="menu-item"><i class="fa-solid fa-chart-simple"></i> Estadísticas</a>
+<a href="#" class="menu-item"><i class="fa-solid fa-gear"></i> Configuración</a>
+<a href="#" class="menu-item"><i class="fa-solid fa-circle-info"></i> Acerca de</a>
+</nav>
+ 
+      <div class="sidebar-promo">
+<div class="rocket">🚀</div>
+<p>¡Organiza, avanza y alcanza tus objetivos!</p>
+<span class="linea"></span>
+</div>
+</aside>
 
 
     <main class="main">
 
-
+            <header class="topbar">
+<div class="search">
+<i class="fa-solid fa-magnifying-glass"></i>
+<input type="text" placeholder="Buscar tareas...">
+</div>
+<div class="topbar-actions">
+<button class="bell">
+<i class="fa-regular fa-bell"></i>
+<span class="badge">3</span>
+</button>
+<div class="avatar">JD</div>
+</div>
+</header>
 
       <div class="content">
         <div class="left">
 
-          
+          <section class="welcome">
+<span class="mano">👋</span>
+<div>
+<h1>¡Hola, equipo!</h1>
+<p>Gestiona tus tareas de forma fácil y visual</p>
+</div>
+<i class="fa-solid fa-paper-plane avion"></i>
+</section>
 
-            <section class="board">
+<section class="new-task card">
+<h2><i class="fa-solid fa-circle-plus"></i> Añadir nueva tarea</h2>
+<form class="form-row" onsubmit="return false">
+<input type="text" placeholder="Escribe una nueva tarea...">
+<button type="button" class="select">
+<i class="fa-regular fa-calendar"></i> Sin fecha <i class="fa-solid fa-chevron-down"></i>
+</button>
+<button type="button" class="select">
+<i class="fa-solid fa-tag"></i> Sin categoría <i class="fa-solid fa-chevron-down"></i>
+</button>
+<button type="submit" class="btn-add"><i class="fa-solid fa-plus"></i> Añadir</button>
+</form>
+</section>
 
-            
+ <section class="board">
+
             <div class="column todo">
               <div class="column-header">
                 <span class="dot"></span> Por hacer <span class="count">3</span>
@@ -102,7 +150,6 @@
               </article>
             </div>
 
-            
             <div class="column done">
               <div class="column-header">
                 <i class="fa-solid fa-circle-check"></i> Completadas <span class="count">1</span>
@@ -149,6 +196,7 @@
             <span class="linea"></span>
           </section>
         </aside>
+        
 
 
       </div>

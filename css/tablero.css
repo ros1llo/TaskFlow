@@ -120,7 +120,6 @@
 }
 .progress h3 i { color: var(--primario); }
 
-/* Círculo de progreso hecho solo con CSS */
 .ring {
   width: 130px;
   height: 130px;
@@ -186,7 +185,6 @@
 }
 .motivation p { color: #3a3e5c; }
 
-/* Responsive de esta parte */
 @media (max-width: 800px) {
   .board { grid-template-columns: 1fr; }
 }
