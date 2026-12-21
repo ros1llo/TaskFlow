@@ -97,7 +97,6 @@
 .tag-backend  { background: #fbe9c8; color: #b5761a; }
 .tag-bug      { background: #fbd3d6; color: var(--bug); }
 
-/* Tarea completada */
 .task.completed h4 {
   text-decoration: line-through;
   color: var(--texto-suave);
@@ -110,7 +109,6 @@
 }
 .fiesta { font-size: 20px; }
 
-/* ===== 6. PANEL DERECHO ===== */
 .progress { padding: 20px; }
 .progress h3,
 .categories h3 {
